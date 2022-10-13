@@ -27,24 +27,24 @@ This section proposes shared workflows and expectations for SCA leadership to ma
 
 # Step 2: Request SCA Board review
 
-## Option 2A: Request SCA Board review in the Quarterly Report
+## Option 2a: Request SCA Board review in the Quarterly Report
 When preparing the Quarterly Report, please include a request for the SCA Board to review the proposed revisions. This can be listed as an Action item, requesting SCA Board review.
 
 The SCA Board will review the proposed revisions during the next quarterly meeting, and will be in touch with next steps. This may include requesting additional information or revisions.
 
-## Option 2B: Contact the SCA committee's Board liaison
+## Option 2b: Contact the SCA committee's Board liaison
 Contact your Board liaison to request Board review. The Board liaison will circulate the request to SCA Board members.
 
 Your Board liaison will be in touch with next steps. This may include requesting additional information or revisions. 
 
 # Step 3: SCA Board reviews proposed Handbook revisions
 
-## Option 3A: SCA Board reviews during the quarterly Board meeting
+## Option 3a: SCA Board reviews during the quarterly Board meeting
 1. Secretary to indicate actions requested in the Quarterly Committee Report, and include them in the Board Meeting Agenda. 
 2. During the Board meeting: Board to review the pull-request and files changed. Board members may add comments. Board to vote if needed.
 3. Board liaison will follow up with the committee.
 
-## Option 3B: SCA Board reviews via email
+## Option 3b: SCA Board reviews via email
 1. The SCA Board liaison will circulate the request to SCA Board members.
 2. Board members to review the pull-request and files changed. Board members may add comments. Board to vote if needed.
 3. Board liaison will follow up with the committee.
