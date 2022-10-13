@@ -1,5 +1,5 @@
-# About this section
 This section proposes shared workflows and expectations for SCA leadership to maintain up to date information in the SCA Handbook. 
+
 # Step 1: SCA Leadership submits Handbook revisions
 
 ## Step 1a: (Optional–for additional revisions on the same page) SCA Leadership submits additional revisions (before the page has been reviewed and merged)
