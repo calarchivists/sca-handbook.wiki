@@ -9,8 +9,6 @@ Any request will include the steps to: a) propose revisions on the Handbook page
 3. Once in edit mode, Contributor to type in revisions in the text box.
 4. Scroll down to the bottom of the page, write a brief description and summary of the revisions. Click "Propose changes." *Note: A good description of the changes provides information about the revision, as well as justification for proposing this revision. Please also indicate your initials, SCA role/committee, and date.*
 
-You may continue to edit this page. When you're ready, follow the next steps to submit a pull request, which will initiate steps for the review process.
-
 ### 1.2 Submit pull request (for review)
 1. On the next page, click "Create pull request"
 2. On the next page, include a brief description and summary of the revisions. Make sure "Allow edits by maintainers" is checked. Click "Create pull request"
