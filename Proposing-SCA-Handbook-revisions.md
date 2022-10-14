@@ -3,18 +3,18 @@ This section proposes shared workflows and expectations for SCA leadership to ma
 ## Step 1: SCA Leadership submits Handbook revisions
 Any request will include the steps to: a) propose revisions on the Handbook page; and b) submit a "pull request" for SCA Board review.
 
-### Propose changes (revisions)
-1) Contributor (Board member and/or committee chair) to find the page they'd like to edit on GitHub: https://github.com/calarchivists/sca-handbook 
-2) Contributor to click the edit button (pencil) to open in edit mode
-3) Once in edit mode, Contributor to type in revisions in the text box.
-4) Scroll down to the bottom of the page, write a brief description and summary of the revisions. Click "Propose changes." *Note: A good description of the changes provides information about the revision, as well as justification for proposing this revision. Please also indicate your initials, SCA role/committee, and date.*
+### 1.1 Propose changes (revisions)
+1. Contributor (Board member and/or committee chair) to find the page they'd like to edit on GitHub: https://github.com/calarchivists/sca-handbook 
+2. Contributor to click the edit button (pencil) to open in edit mode
+3. Once in edit mode, Contributor to type in revisions in the text box.
+4. Scroll down to the bottom of the page, write a brief description and summary of the revisions. Click "Propose changes." *Note: A good description of the changes provides information about the revision, as well as justification for proposing this revision. Please also indicate your initials, SCA role/committee, and date.*
 
 You may continue to edit this page. When you're ready, follow the next steps to submit a pull request, which will initiate steps for the review process.
 
-### Submit pull request (for review)
-1) On the next page, click "Create pull request"
-2) On the next page, include a brief description and summary of the revisions. Make sure "Allow edits by maintainers" is checked. Click "Create pull request"
-3) See "Step 2" to request SCA Board review.
+### 1.2 Submit pull request (for review)
+1. On the next page, click "Create pull request"
+2. On the next page, include a brief description and summary of the revisions. Make sure "Allow edits by maintainers" is checked. Click "Create pull request"
+3. See "Step 2" to request SCA Board review.
 
 ### Optional: Submit additional revisions
 This is an optional step, if needed. Before the page has been reviewed and merged into the published Handbook, you may submit additional revisions on a page that already has a pull request submitted.
@@ -37,11 +37,11 @@ This is an optional step, if needed. SCA Leadership may propose to have a *new* 
 ## Step 2: Request SCA Board review
 All SCA Handbook revisions will require SCA Board review. There are a couple of paths to initiate the review: a) request an action item in the quarterly report; or b) contact the SCA committee's Board liaison. 
 
-**Option 2a: Request SCA Board review in the Quarterly Report**
+### Option 2a: Request SCA Board review in the Quarterly Report
 1. When preparing the Quarterly Report, please include a request for the SCA Board to review the proposed revisions. This can be listed as an Action item, requesting SCA Board review.
 2. The SCA Board will review the proposed revisions during the next quarterly meeting, and will be in touch with next steps. This may include requesting additional information or revisions.
 
-**Option 2b: Contact the SCA committee's Board liaison**
+### Option 2b: Contact the SCA committee's Board liaison
 1. Contact your Board liaison to request Board review. The Board liaison will circulate the request to SCA Board members.
 2. Your Board liaison will be in touch with next steps. This may include requesting additional information or revisions. 
 
